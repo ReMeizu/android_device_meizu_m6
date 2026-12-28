@@ -43,3 +43,9 @@ source build/envsetup.sh
 breakfast meizu_m6
 brunch meizu_m6
 ```
+
+## Shared product rules
+
+Sync [device/meizu/common](https://github.com/ReMeizu/android_device_meizu_common/tree/lineage-20.0)
+alongside this tree. The MT6750 product rules use this board's init, radio,
+sensor and Wi-Fi files. Its own BoardConfig keeps the display and partition sizes.
